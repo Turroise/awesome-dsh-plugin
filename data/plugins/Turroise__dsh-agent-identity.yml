@@ -1,0 +1,6 @@
+url: https://github.com/Turroise/dsh-agent-identity
+name: Turroise/dsh-agent-identity
+category: identity
+description:
+  en: Resolves Main/Sub and Lead/Member identity per DSH session (runtime, git level, bridge, manual/global overrides), grants Lead identity and delegation charter dynamically, envelopes cross-session dispatch messages with sender identity, provides the dsh_bridge tool/CLI, and enforces a policy.json cost gate.
+  zh: 为 DSH 会话判定 Main/Sub 与 Lead/Member 身份（runtime、git 层级、bridge、手动/全局覆盖），动态授予 Lead 身份与委派章程，为跨会话派工消息加发送者身份信封，提供 dsh_bridge 工具/CLI，并按 policy.json 执行成本闸门。
